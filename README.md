@@ -16,7 +16,7 @@ AI-assisted end-to-end design pipeline — custom MCPs and automated functions f
 Document processing tools, RAG based help systems, CRM integrations...  enterprise AI systems design and implementation. 
 
 
-Earlier agentic work
+Earlier agentic work:
 
 The golden-hour-* repos are multi-agent pipelines built for a UE5 VR mass-casualty triage trainer: a CrewAI crew, a RAG content pipeline, generator/evaluator/refiner loops with an LLM judge, and a goal-oriented coding agent that reads design docs and C++ to implement missing systems.
 
